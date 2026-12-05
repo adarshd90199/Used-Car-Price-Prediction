@@ -1,0 +1,4 @@
+streanlit
+scikit-learn
+joblib
+pandas
